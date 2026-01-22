@@ -1,0 +1,64 @@
+{
+  "sitFAQData": [
+    {
+      "keywords": ["timing", "college time", "working hours", "schedule", "hours"],
+      "answer": "SIT college timings are from 9:00 AM to 5:00 PM, Monday to Friday."
+    },
+    {
+      "keywords": ["office", "admin office", "administrative"],
+      "answer": "Administrative office is open from 10:00 AM to 4:30 PM on weekdays."
+    },
+    {
+      "keywords": ["courses", "branches", "programs", "degree", "btech", "mtech"],
+      "answer": "SIT offers B.Tech, M.Tech and PhD programs in Computer Science, Mechanical, Electronics & Telecommunication, Civil Engineering, and Artificial Intelligence & Data Science."
+    },
+    {
+      "keywords": ["fees", "fee structure", "cost", "tuition", "money"],
+      "answer": "The annual fee for B.Tech programs is approximately ₹3.1 lakhs. For detailed fee structure, please contact the admission office."
+    },
+    {
+      "keywords": ["admission", "apply", "application", "entrance"],
+      "answer": "Admissions are conducted through SITEEE (SIT Entrance Exam) and JEE Main based counselling process."
+    },
+    {
+      "keywords": ["eligibility", "qualification", "criteria", "requirements"],
+      "answer": "Minimum eligibility for B.Tech is 10+2 with Physics and Mathematics as compulsory subjects with minimum 50% marks."
+    },
+    {
+      "keywords": ["contact", "phone", "call", "number"],
+      "answer": "You can contact SIT at +91-20-61936200 for any queries or information."
+    },
+    {
+      "keywords": ["email", "mail", "contact email"],
+      "answer": "Official email: sitpune@symlaw.ac.in"
+    },
+    {
+      "keywords": ["address", "location", "where", "campus"],
+      "answer": "SIT is located at Lavale, Pune, Maharashtra 412115. The campus is easily accessible from Pune city."
+    },
+    {
+      "keywords": ["hostel", "accommodation", "residence", "stay"],
+      "answer": "Yes, separate hostel facilities are available for boys and girls with all modern amenities and mess facilities."
+    },
+    {
+      "keywords": ["placement", "job", "career", "companies", "recruitment"],
+      "answer": "SIT provides strong placement support with top companies like Infosys, TCS, Accenture, Wipro, and many startups visiting the campus."
+    },
+    {
+      "keywords": ["library", "books", "study"],
+      "answer": "The central library is open from 9:00 AM to 8:00 PM with extensive collection of books, journals, and digital resources."
+    },
+    {
+      "keywords": ["online", "offline", "classes", "mode"],
+      "answer": "Classes are conducted in offline mode with some blended learning components and online resources available."
+    },
+    {
+      "keywords": ["holiday", "vacation", "break"],
+      "answer": "SIT follows the Symbiosis University holiday calendar. Academic calendar is available on the official website."
+    },
+    {
+      "keywords": ["website", "site", "online", "web"],
+      "answer": "Visit the official website: https://www.sitpune.edu.in for detailed information and updates."
+    }
+  ]
+}
